@@ -1,0 +1,1594 @@
+[
+  {
+    "id": "thema11_taak1",
+    "subject": "Ga je mee?",
+    "level": "A1-A2",
+    "parts": {
+      "pt1": {
+        "words": [
+          {
+            "id": 1,
+            "word": "agenda",
+            "translation": "agenda",
+            "type": "noun",
+            "article": "de",
+            "plural": "agenda's",
+            "separable": false,
+            "separableParts": null,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 2,
+            "word": "als",
+            "translation": "if",
+            "type": "linking",
+            "subtype": "condition",
+            "article": null,
+            "plural": null,
+            "separable": false,
+            "separableParts": null,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 3,
+            "word": "behoorlijk",
+            "translation": "quite",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 4,
+            "word": "binnenkort",
+            "translation": "soon",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 5,
+            "word": "gelijk",
+            "translation": "right",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 6,
+            "word": "heerlijk",
+            "translation": "delicious",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 7,
+            "word": "hockey",
+            "translation": "hockey",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 8,
+            "word": "lastig",
+            "translation": "difficult",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 9,
+            "word": "meegaan",
+            "translation": "to go along",
+            "type": "verb",
+            "separable": true,
+            "separableParts": { "prefix": "mee", "base": "gaan" },
+            "forms": {
+              "present": {
+                "ik": "ga mee",
+                "jij": "gaat mee",
+                "hij": "gaat mee",
+                "wij": "gaan mee",
+                "jullie": "gaan mee",
+                "zij": "gaan mee"
+              },
+              "past": { "ik": "ging mee", "wij": "gingen mee" },
+              "perfect": { "auxiliary": "zijn", "participle": "meegegaan" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 10,
+            "word": "omdat",
+            "translation": "because",
+            "type": "linking",
+            "subtype": "reason",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 11,
+            "word": "plezier",
+            "translation": "pleasure",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 12,
+            "word": "sauna",
+            "translation": "sauna",
+            "type": "noun",
+            "article": "de",
+            "plural": "sauna's",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      },
+      "pt2": {
+        "words": [
+          {
+            "id": 13,
+            "word": "sowieso",
+            "translation": "anyway",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 14,
+            "word": "speciaal",
+            "translation": "special",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 15,
+            "word": "strand",
+            "translation": "beach",
+            "type": "noun",
+            "article": "het",
+            "plural": "stranden",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 16,
+            "word": "trainen",
+            "translation": "to train",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "train",
+                "jij": "traint",
+                "hij": "traint",
+                "wij": "trainen",
+                "jullie": "trainen",
+                "zij": "trainen"
+              },
+              "past": { "ik": "trainde", "wij": "trainden" },
+              "perfect": { "auxiliary": "hebben", "participle": "getraind" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 17,
+            "word": "training",
+            "translation": "training",
+            "type": "noun",
+            "article": "de",
+            "plural": "trainingen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 18,
+            "word": "veld",
+            "translation": "field",
+            "type": "noun",
+            "article": "het",
+            "plural": "velden",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 19,
+            "word": "volwassene",
+            "translation": "adult",
+            "type": "noun",
+            "article": "de",
+            "plural": "volwassenen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 20,
+            "word": "voorlopig",
+            "translation": "for now",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 21,
+            "word": "wandelen",
+            "translation": "to walk",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "wandel",
+                "jij": "wandelt",
+                "hij": "wandelt",
+                "wij": "wandelen",
+                "jullie": "wandelen",
+                "zij": "wandelen"
+              },
+              "past": { "ik": "wandelde", "wij": "wandelden" },
+              "perfect": { "auxiliary": "hebben", "participle": "gewandeld" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 22,
+            "word": "wedstrijd",
+            "translation": "match",
+            "type": "noun",
+            "article": "de",
+            "plural": "wedstrijden",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 23,
+            "word": "zwembad",
+            "translation": "swimming pool",
+            "type": "noun",
+            "article": "het",
+            "plural": "zwembaden",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 24,
+            "word": "zwemmen",
+            "translation": "to swim",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "zwem",
+                "jij": "zwemt",
+                "hij": "zwemt",
+                "wij": "zwemmen",
+                "jullie": "zwemmen",
+                "zij": "zwemmen"
+              },
+              "past": { "ik": "zwom", "wij": "zwommen" },
+              "perfect": { "auxiliary": "hebben", "participle": "gezwommen" }
+            },
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "thema11_taak2",
+    "subject": "Kan ik 'nee' zeggen?",
+    "level": "A1-A2",
+    "parts": {
+      "pt1": {
+        "words": [
+          {
+            "id": 25,
+            "word": "bedenken",
+            "translation": "to think of",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "bedenk",
+                "jij": "bedenkt",
+                "hij": "bedenkt",
+                "wij": "bedenken",
+                "jullie": "bedenken",
+                "zij": "bedenken"
+              },
+              "past": { "ik": "bedacht", "wij": "bedachten" },
+              "perfect": { "auxiliary": "hebben", "participle": "bedacht" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 26,
+            "word": "bovendien",
+            "translation": "besides",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 27,
+            "word": "durven",
+            "translation": "to dare",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "durf",
+                "jij": "durft",
+                "hij": "durft",
+                "wij": "durven",
+                "jullie": "durven",
+                "zij": "durven"
+              },
+              "past": { "ik": "durfde", "wij": "durfden" },
+              "perfect": { "auxiliary": "hebben", "participle": "gedurfd" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 28,
+            "word": "egoïstisch",
+            "translation": "selfish",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 29,
+            "word": "examen",
+            "translation": "exam",
+            "type": "noun",
+            "article": "het",
+            "plural": "examens",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 30,
+            "word": "excuus",
+            "translation": "excuse",
+            "type": "noun",
+            "article": "het",
+            "plural": "excuses",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 31,
+            "word": "kwaad",
+            "translation": "angry",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 32,
+            "word": "liegen",
+            "translation": "to lie",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "lieg",
+                "jij": "liegt",
+                "hij": "liegt",
+                "wij": "liegen",
+                "jullie": "liegen",
+                "zij": "liegen"
+              },
+              "past": { "ik": "loog", "wij": "logen" },
+              "perfect": { "auxiliary": "hebben", "participle": "gelogen" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 33,
+            "word": "logeren",
+            "translation": "to stay over",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "loge(e)r",
+                "jij": "logeert",
+                "hij": "logeert",
+                "wij": "logeren",
+                "jullie": "logeren",
+                "zij": "logeren"
+              },
+              "past": { "ik": "logeerde", "wij": "loge(e)rden" },
+              "perfect": { "auxiliary": "hebben", "participle": "gelogeerd" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 34,
+            "word": "moeite",
+            "translation": "effort",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 35,
+            "word": "neef",
+            "translation": "cousin (male)",
+            "type": "noun",
+            "article": "de",
+            "plural": "neven",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 36,
+            "word": "nicht",
+            "translation": "cousin (female)",
+            "type": "noun",
+            "article": "de",
+            "plural": "nichten",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      },
+      "pt2": {
+        "words": [
+          {
+            "id": 37,
+            "word": "ontdekken",
+            "translation": "to discover",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "ontdek",
+                "jij": "ontdekt",
+                "hij": "ontdekt",
+                "wij": "ontdekken",
+                "jullie": "ontdekken",
+                "zij": "ontdekken"
+              },
+              "past": { "ik": "ontdekte", "wij": "ontdekten" },
+              "perfect": { "auxiliary": "hebben", "participle": "ontdekt" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 38,
+            "word": "oppassen op",
+            "translation": "to babysit",
+            "type": "verb",
+            "separable": true,
+            "separableParts": { "prefix": "op", "base": "passen" },
+            "forms": {
+              "present": { "ik": "pas op", "wij": "passen op" },
+              "past": { "ik": "paste op", "wij": "pasten op" },
+              "perfect": { "auxiliary": "hebben", "participle": "opgepast" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 39,
+            "word": "plan",
+            "translation": "plan",
+            "type": "noun",
+            "article": "het",
+            "plural": "plannen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 40,
+            "word": "reizen",
+            "translation": "to travel",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "reis",
+                "jij": "reist",
+                "hij": "reist",
+                "wij": "reizen",
+                "jullie": "reizen",
+                "zij": "reizen"
+              },
+              "past": { "ik": "reisde", "wij": "reisden" },
+              "perfect": { "auxiliary": "hebben", "participle": "gereisd" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 41,
+            "word": "schoonouders",
+            "translation": "in-laws",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 42,
+            "word": "smoes",
+            "translation": "excuse",
+            "type": "noun",
+            "article": "de",
+            "plural": "smoezen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 43,
+            "word": "vast",
+            "translation": "certainly",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 44,
+            "word": "verzinnen",
+            "translation": "to make up",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "verzin",
+                "jij": "verzint",
+                "hij": "verzint",
+                "wij": "verzinnen",
+                "jullie": "verzinnen",
+                "zij": "verzinnen"
+              },
+              "past": { "ik": "verzon", "wij": "verzonnen" },
+              "perfect": { "auxiliary": "hebben", "participle": "verzonnen" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 45,
+            "word": "vriendschap",
+            "translation": "friendship",
+            "type": "noun",
+            "article": "de",
+            "plural": "vriendschappen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 46,
+            "word": "waarheid",
+            "translation": "truth",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 47,
+            "word": "zwager",
+            "translation": "brother-in-law",
+            "type": "noun",
+            "article": "de",
+            "plural": "zwagers",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "thema11_taak3",
+    "subject": "Kun je vrijdag voor me invallen?",
+    "level": "A1-A2",
+    "parts": {
+      "pt1": {
+        "words": [
+          {
+            "id": 48,
+            "word": "bar",
+            "translation": "bar",
+            "type": "noun",
+            "article": "de",
+            "plural": "bars",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 49,
+            "word": "bardienst",
+            "translation": "bar shift",
+            "type": "noun",
+            "article": "de",
+            "plural": "bardiensten",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 50,
+            "word": "beurt",
+            "translation": "turn",
+            "type": "noun",
+            "article": "de",
+            "plural": "beurten",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 51,
+            "word": "dienst",
+            "translation": "shift/service",
+            "type": "noun",
+            "article": "de",
+            "plural": "diensten",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 52,
+            "word": "herfst",
+            "translation": "autumn",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 53,
+            "word": "hierheen",
+            "translation": "to here",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 54,
+            "word": "hoezo",
+            "translation": "how come",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 55,
+            "word": "invallen",
+            "translation": "to substitute",
+            "type": "verb",
+            "separable": true,
+            "separableParts": { "prefix": "in", "base": "vallen" },
+            "forms": {
+              "present": {
+                "ik": "val in",
+                "jij": "valt in",
+                "hij": "valt in",
+                "wij": "vallen in",
+                "jullie": "vallen in",
+                "zij": "vallen in"
+              },
+              "past": { "ik": "viel in", "wij": "vielen in" },
+              "perfect": { "auxiliary": "zijn", "participle": "ingevallen" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 56,
+            "word": "juf",
+            "translation": "teacher (female)",
+            "type": "noun",
+            "article": "de",
+            "plural": "juffen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 57,
+            "word": "kaartje",
+            "translation": "ticket",
+            "type": "noun",
+            "article": "het",
+            "plural": "kaartjes",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 58,
+            "word": "kantine",
+            "translation": "canteen",
+            "type": "noun",
+            "article": "de",
+            "plural": "kantines",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 59,
+            "word": "oom",
+            "translation": "uncle",
+            "type": "noun",
+            "article": "de",
+            "plural": "ooms",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      },
+      "pt2": {
+        "words": [
+          {
+            "id": 60,
+            "word": "overnemen",
+            "translation": "to take over",
+            "type": "verb",
+            "separable": true,
+            "separableParts": { "prefix": "over", "base": "nemen" },
+            "forms": {
+              "present": {
+                "ik": "neem over",
+                "jij": "neemt over",
+                "hij": "neemt over",
+                "wij": "nemen over",
+                "jullie": "nemen over",
+                "zij": "nemen over"
+              },
+              "past": { "ik": "nam over", "wij": "namen over" },
+              "perfect": { "auxiliary": "hebben", "participle": "overgenomen" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 61,
+            "word": "regen",
+            "translation": "rain",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 62,
+            "word": "rooster",
+            "translation": "schedule",
+            "type": "noun",
+            "article": "het",
+            "plural": "roosters",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 63,
+            "word": "schoolplein",
+            "translation": "schoolyard",
+            "type": "noun",
+            "article": "het",
+            "plural": "schoolpleinen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 64,
+            "word": "super",
+            "translation": "great",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 65,
+            "word": "tante",
+            "translation": "aunt",
+            "type": "noun",
+            "article": "de",
+            "plural": "tantes",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 66,
+            "word": "tentoonstelling",
+            "translation": "exhibition",
+            "type": "noun",
+            "article": "de",
+            "plural": "tentoonstellingen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 67,
+            "word": "vereniging",
+            "translation": "association",
+            "type": "noun",
+            "article": "de",
+            "plural": "verenigingen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 68,
+            "word": "vieren",
+            "translation": "to celebrate",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "vier",
+                "jij": "viert",
+                "hij": "viert",
+                "wij": "vieren",
+                "jullie": "vieren",
+                "zij": "vieren"
+              },
+              "past": { "ik": "vierde", "wij": "vierden" },
+              "perfect": { "auxiliary": "hebben", "participle": "gevierd" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 69,
+            "word": "vrijwilligerswerk",
+            "translation": "volunteer work",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 70,
+            "word": "wind",
+            "translation": "wind",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 71,
+            "word": "zonde",
+            "translation": "shame",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "thema11_taak4",
+    "subject": "We zijn vandaag vrij",
+    "level": "A1-A2",
+    "parts": {
+      "pt1": {
+        "words": [
+          {
+            "id": 72,
+            "word": "aflopen",
+            "translation": "to end",
+            "type": "verb",
+            "separable": true,
+            "separableParts": { "prefix": "af", "base": "lopen" },
+            "forms": {
+              "present": {
+                "ik": "loop af",
+                "jij": "loopt af",
+                "hij": "loopt af",
+                "wij": "lopen af",
+                "jullie": "lopen af",
+                "zij": "lopen af"
+              },
+              "past": { "ik": "liep af", "wij": "liepen af" },
+              "perfect": { "auxiliary": "zijn", "participle": "afgelopen" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 73,
+            "word": "bedrijf",
+            "translation": "company",
+            "type": "noun",
+            "article": "het",
+            "plural": "bedrijven",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 74,
+            "word": "behalve",
+            "translation": "except",
+            "type": "linking",
+            "subtype": "exception",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 75,
+            "word": "christelijk",
+            "translation": "Christian",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 76,
+            "word": "datum",
+            "translation": "date",
+            "type": "noun",
+            "article": "de",
+            "plural": "data",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 77,
+            "word": "enzovoorts",
+            "translation": "etcetera",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 78,
+            "word": "Europees",
+            "translation": "European",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 79,
+            "word": "Hemelvaart",
+            "translation": "Ascension Day",
+            "type": "noun",
+            "article": null,
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 80,
+            "word": "herdenken",
+            "translation": "to commemorate",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "herdenk",
+                "jij": "herdenkt",
+                "hij": "herdenkt",
+                "wij": "herdenken",
+                "jullie": "herdenken",
+                "zij": "herdenken"
+              },
+              "past": { "ik": "herdacht", "wij": "herdachten" },
+              "perfect": { "auxiliary": "hebben", "participle": "herdacht" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 81,
+            "word": "Kerstmis",
+            "translation": "Christmas",
+            "type": "noun",
+            "article": null,
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 82,
+            "word": "koning",
+            "translation": "king",
+            "type": "noun",
+            "article": "de",
+            "plural": "koningen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 83,
+            "word": "Koningsdag",
+            "translation": "King's Day",
+            "type": "noun",
+            "article": null,
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 84,
+            "word": "midden",
+            "translation": "middle",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 85,
+            "word": "noorden",
+            "translation": "north",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      },
+      "pt2": {
+        "words": [
+          {
+            "id": 86,
+            "word": "officieel",
+            "translation": "official",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 87,
+            "word": "oorlog",
+            "translation": "war",
+            "type": "noun",
+            "article": "de",
+            "plural": "oorlogen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 88,
+            "word": "optreden",
+            "translation": "to perform",
+            "type": "verb",
+            "separable": true,
+            "separableParts": { "prefix": "op", "base": "treden" },
+            "forms": {
+              "present": {
+                "ik": "treed op",
+                "jij": "treedt op",
+                "hij": "treedt op",
+                "wij": "treden op",
+                "jullie": "treden op",
+                "zij": "treden op"
+              },
+              "past": { "ik": "trad op", "wij": "traden op" },
+              "perfect": { "auxiliary": "zijn", "participle": "opgetreden" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 89,
+            "word": "oranje",
+            "translation": "orange",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 90,
+            "word": "oud en nieuw",
+            "translation": "New Year's Eve",
+            "type": "noun",
+            "article": null,
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 91,
+            "word": "Pasen",
+            "translation": "Easter",
+            "type": "noun",
+            "article": null,
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 92,
+            "word": "Pinksteren",
+            "translation": "Pentecost",
+            "type": "noun",
+            "article": null,
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 93,
+            "word": "regio",
+            "translation": "region",
+            "type": "noun",
+            "article": "de",
+            "plural": "regio's",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 94,
+            "word": "respect",
+            "translation": "respect",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 95,
+            "word": "scholier",
+            "translation": "student",
+            "type": "noun",
+            "article": "de",
+            "plural": "scholieren",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 96,
+            "word": "slachtoffer",
+            "translation": "victim",
+            "type": "noun",
+            "article": "het",
+            "plural": "slachtoffers",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 97,
+            "word": "stil",
+            "translation": "quiet",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 98,
+            "word": "traditie",
+            "translation": "tradition",
+            "type": "noun",
+            "article": "de",
+            "plural": "tradities",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 99,
+            "word": "voorjaar",
+            "translation": "spring (season)",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 100,
+            "word": "zuiden",
+            "translation": "south",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "thema12_taak1",
+    "subject": "Op de basisschool",
+    "level": "A1-A2",
+    "parts": {
+      "pt1": {
+        "words": [
+          {
+            "id": 101,
+            "word": "aardrijkskunde",
+            "translation": "geography",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 102,
+            "word": "bedrag",
+            "translation": "amount",
+            "type": "noun",
+            "article": "het",
+            "plural": "bedragen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 103,
+            "word": "biologie",
+            "translation": "biology",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 104,
+            "word": "bouwen",
+            "translation": "to build",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "bouw",
+                "jij": "bouwt",
+                "hij": "bouwt",
+                "wij": "bouwen",
+                "jullie": "bouwen",
+                "zij": "bouwen"
+              },
+              "past": { "ik": "bouwde", "wij": "bouwden" },
+              "perfect": { "auxiliary": "hebben", "participle": "gebouwd" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 105,
+            "word": "eerder",
+            "translation": "earlier",
+            "type": "adverb",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 106,
+            "word": "engels",
+            "translation": "English",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 107,
+            "word": "geschiedenis",
+            "translation": "history",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 108,
+            "word": "gymnastiek",
+            "translation": "gymnastics",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 109,
+            "word": "klas",
+            "translation": "class",
+            "type": "noun",
+            "article": "de",
+            "plural": "klassen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 110,
+            "word": "knutselen",
+            "translation": "to do crafts",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "knutsel",
+                "jij": "knutselt",
+                "hij": "knutselt",
+                "wij": "knutselen",
+                "jullie": "knutselen",
+                "zij": "knutselen"
+              },
+              "past": { "ik": "knutselde", "wij": "knutselden" },
+              "perfect": { "auxiliary": "hebben", "participle": "geknutseld" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 111,
+            "word": "leerling",
+            "translation": "student",
+            "type": "noun",
+            "article": "de",
+            "plural": "leerlingen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 112,
+            "word": "lokaal",
+            "translation": "classroom",
+            "type": "noun",
+            "article": "het",
+            "plural": "lokalen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      },
+      "pt2": {
+        "words": [
+          {
+            "id": 113,
+            "word": "meester",
+            "translation": "teacher",
+            "type": "noun",
+            "article": "de",
+            "plural": "meesters",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 114,
+            "word": "omgaan met",
+            "translation": "to deal with",
+            "type": "verb",
+            "separable": true,
+            "separableParts": { "prefix": "om", "base": "gaan" },
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 115,
+            "word": "ontwikkeling",
+            "translation": "development",
+            "type": "noun",
+            "article": "de",
+            "plural": "ontwikkelingen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 116,
+            "word": "pauze",
+            "translation": "break",
+            "type": "noun",
+            "article": "de",
+            "plural": "pauzes",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 117,
+            "word": "prestatie",
+            "translation": "performance",
+            "type": "noun",
+            "article": "de",
+            "plural": "prestaties",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 118,
+            "word": "rekenen",
+            "translation": "math",
+            "type": "noun",
+            "article": "het",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 119,
+            "word": "religie",
+            "translation": "religion",
+            "type": "noun",
+            "article": "de",
+            "plural": null,
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 120,
+            "word": "rennen",
+            "translation": "to run",
+            "type": "verb",
+            "separable": false,
+            "forms": {
+              "present": {
+                "ik": "ren",
+                "jij": "rent",
+                "hij": "rent",
+                "wij": "rennen",
+                "jullie": "rennen",
+                "zij": "rennen"
+              },
+              "past": { "ik": "rende", "wij": "renden" },
+              "perfect": { "auxiliary": "hebben", "participle": "gerend" }
+            },
+            "metadata": {}
+          },
+          {
+            "id": 121,
+            "word": "schoolreisje",
+            "translation": "school trip",
+            "type": "noun",
+            "article": "het",
+            "plural": "schoolreisjes",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 122,
+            "word": "uitstapje",
+            "translation": "trip",
+            "type": "noun",
+            "article": "het",
+            "plural": "uitstapjes",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 123,
+            "word": "uniform",
+            "translation": "uniform",
+            "type": "noun",
+            "article": "het",
+            "plural": "uniformen",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 124,
+            "word": "vak",
+            "translation": "subject",
+            "type": "noun",
+            "article": "het",
+            "plural": "vakken",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          },
+          {
+            "id": 125,
+            "word": "verplicht",
+            "translation": "mandatory",
+            "type": "adjective",
+            "separable": false,
+            "forms": null,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  }
+]
